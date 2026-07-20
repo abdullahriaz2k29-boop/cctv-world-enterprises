@@ -1,0 +1,135 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#000;
+    color:white;
+}
+
+header{
+    background:#111;
+    display:flex;
+    align-items:center;
+    padding:15px;
+}
+
+.menu-icon{
+    font-size:30px;
+    cursor:pointer;
+    color:gold;
+}
+
+.company-name{
+    margin-left:20px;
+    color:gold;
+}
+
+.side-menu{
+    height:100%;
+    width:0;
+    position:fixed;
+    top:0;
+    left:0;
+    background:#111;
+    overflow-x:hidden;
+    transition:0.5s;
+    z-index:999;
+    padding-top:60px;
+}
+
+.side-menu a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px 25px;
+}
+
+.side-menu a:hover{
+    background:gold;
+    color:black;
+}
+
+.close-btn{
+    position:absolute;
+    right:20px;
+    top:10px;
+    font-size:35px;
+    cursor:pointer;
+}
+
+.banner{
+    background:red;
+    overflow:hidden;
+    white-space:nowrap;
+    padding:12px 0;
+}
+
+.banner-track{
+    display:inline-block;
+    animation:scroll 12s linear infinite;
+}
+
+.banner-track span{
+    margin-right:60px;
+    font-weight:bold;
+}
+
+@keyframes scroll{
+    from{transform:translateX(100%);}
+    to{transform:translateX(-100%);}
+}
+
+.hero{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.main-logo{
+    width:220px;
+    display:block;
+    margin:20px auto;
+}
+
+.hero h1{
+    color:gold;
+}
+
+.hero-btn,
+.order-btn{
+    display:inline-block;
+    background:gold;
+    color:black;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:6px;
+    font-weight:bold;
+    margin-top:20px;
+}
+
+.products{
+    padding:40px 20px;
+}
+
+.products h2{
+    text-align:center;
+    color:gold;
+}
+
+.product-card{
+    max-width:800px;
+    margin:20px auto;
+    background:#111;
+    border:1px solid gold;
+    border-radius:10px;
+    padding:20px;
+}
+
+.order-section{
+    text-align:center;
+    padding:40px 20px;
+}
+
+footer{
+    background:#111;
+    text-align:center;
+    padding:20px;
+}
